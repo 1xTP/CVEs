@@ -9,6 +9,7 @@ Self-contained Docker reproduction environments and proof-of-concept scripts for
 
 | CVE ID | Target | Affected Versions | Vulnerability Class | Writeup |
 | :--- | :--- | :--- | :--- | :--- |
+| [CVE-2026-149771](./CVE-2026-149771/) | OpenNMS Horizon / Meridian | Horizon 36.0.0 – 36.0.6; Meridian 2024–2026 | Unauthenticated RCE & SSRF (`CWE-306`, `CWE-918`) | [Full Analysis](https://1xtp.github.io/writeups/cves/2026-12-12-cve-2026-149771-opennms-hawtio-rce/) |
 | [CVE-2026-9198](./CVE-2026-9198/) | IBM Langflow OSS | 1.0.0 – 1.10.0 | Unauthenticated RCE (`CWE-94`) | [Full Analysis](https://1xtp.github.io/writeups/cves/2026-12-11-cve-2026-9198-langflow-rce/) |
 
 ## Repository Layout
