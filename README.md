@@ -9,9 +9,10 @@ Self-contained Docker reproduction environments and proof-of-concept scripts for
 
 | CVE ID | Target | Affected Versions | Vulnerability Class | Writeup |
 | :--- | :--- | :--- | :--- | :--- |
-| [CVE-2026-144879](./CVE-2026-144879/) | Azul Payara Server | Community < 7.2026.12; Enterprise < 7.5.0 / 6.43.0 / 5.92.0 / 4.1.2.191.60 | EL Injection RCE (`CWE-917`) | [Full Analysis](https://1xtp.github.io/writeups/cves/2026-12-13-cve-2026-144879-payara-gadget-el-rce/) |
-| [CVE-2026-149771](./CVE-2026-149771/) | OpenNMS Horizon / Meridian | Horizon 36.0.0 – 36.0.6; Meridian 2024–2026 | Unauthenticated RCE & SSRF (`CWE-306`, `CWE-918`) | [Full Analysis](https://1xtp.github.io/writeups/cves/2026-12-12-cve-2026-149771-opennms-hawtio-rce/) |
-| [CVE-2026-9198](./CVE-2026-9198/) | IBM Langflow OSS | 1.0.0 – 1.10.0 | Unauthenticated RCE (`CWE-94`) | [Full Analysis](https://1xtp.github.io/writeups/cves/2026-12-11-cve-2026-9198-langflow-rce/) |
+| [CVE-2026-152679](./CVE-2026-152679/) | XWiki Platform | `< 16.10.18` · `< 17.10.9` · `< 18.4.0` | Unauthenticated RCE via code injection (`CWE-94`) | [Full Analysis](https://1xtp.github.io/writeups/cves/2026-12-15-cve-2026-152679-xwiki-wikimanager-rce/) |
+| [CVE-2026-144879](./CVE-2026-144879/) | Azul Payara Server | Community: `< 7.2026.12` (incl. 5.x–6.x EOL)<br>Enterprise: `< 7.5.0` · `< 6.43.0` · `< 5.92.0` · `< 4.1.2.191.60` | EL Injection RCE (`CWE-917`) | [Full Analysis](https://1xtp.github.io/writeups/cves/2026-12-13-cve-2026-144879-payara-gadget-el-rce/) |
+| [CVE-2026-149771](./CVE-2026-149771/) | OpenNMS Horizon / Meridian | Horizon: `36.0.0` – `< 37.0.0`<br>Meridian: `< 2024.3.16` · `< 2025.0.13` · `< 2026.0.3` | Unauthenticated RCE & SSRF (`CWE-306`, `CWE-918`) | [Full Analysis](https://1xtp.github.io/writeups/cves/2026-12-12-cve-2026-149771-opennms-hawtio-rce/) |
+| [CVE-2026-9198](./CVE-2026-9198/) | IBM Langflow OSS | `1.0.0` – `1.10.0` (`< 1.10.1`) | Unauthenticated RCE (`CWE-94`) | [Full Analysis](https://1xtp.github.io/writeups/cves/2026-12-11-cve-2026-9198-langflow-rce/) |
 
 ## Repository Layout
 
@@ -23,8 +24,10 @@ CVEs/
 └── CVE-YYYY-XXXXX/
     ├── docker-compose.yml  # Pinned vulnerable target (loopback-only)
     ├── <poc>.py            # Standalone proof-of-concept script
+    ├── detections/         # Detection rules and sample captures
     └── README.md           # Target details, exact PoC usage, and writeup link
 ```
+*Note: Some CVE folders may move the docker-compose file into a `lab` subfolder due to some external requirements.*
 
 ## Prerequisites
 
